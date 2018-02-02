@@ -2,6 +2,8 @@
 
 A college is a place where students meet new people and make new friends. In the life of a student, the student election plays an equally important role in the general election. Some people even consider these elections as the base for a political career. Across India, there are more than 35,000 colleges in which some or other forms of student elections are conducted every year. The elections start by nominating a candidate and ends in declaring the result. There are instances when a student can appeal against the eligibility of the candidate then again by-elections are held. These election processes consume a very important portion of time that could be utilized in the studies. But the election has its own importance, so it can’t be avoided. The best way to save time, as well as conduct election, is using the [student voting app launched by right2vote](https://right2vote.in/what-we-do/student-voting/).
 
+![](https://i0.wp.com/right2vote.in/wp-content/uploads/2018/01/1.jpg?fit=1024%2C900&ssl=1)
+
 **How this student app functions?**
 
 **Nomination**
